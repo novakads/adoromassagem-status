@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/adoromassagem.com.ico",
     "slug": "site",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1867,
-    "timeDay": 1133,
-    "timeWeek": 1640,
-    "timeMonth": 2055,
-    "timeYear": 1867,
+    "uptime": "99.11%",
+    "uptimeDay": "53.68%",
+    "uptimeWeek": "93.38%",
+    "uptimeMonth": "98.48%",
+    "uptimeYear": "99.11%",
+    "time": 1833,
+    "timeDay": 116,
+    "timeWeek": 1456,
+    "timeMonth": 1982,
+    "timeYear": 1833,
     "dailyMinutesDown": {
-      "2026-12-03": 1
+      "2026-12-03": 667
     }
   },
   {
@@ -25,18 +25,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/adoromassagem.com.ico",
     "slug": "busca-de-profissionais",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 484,
-    "timeDay": 215,
-    "timeWeek": 323,
-    "timeMonth": 506,
-    "timeYear": 484,
+    "uptime": "99.11%",
+    "uptimeDay": "53.70%",
+    "uptimeWeek": "93.39%",
+    "uptimeMonth": "98.48%",
+    "uptimeYear": "99.11%",
+    "time": 478,
+    "timeDay": 125,
+    "timeWeek": 305,
+    "timeMonth": 494,
+    "timeYear": 478,
     "dailyMinutesDown": {
-      "2026-12-03": 0
+      "2026-12-03": 667
     }
   },
   {
@@ -45,16 +45,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/adoromassagem.com.ico",
     "slug": "entrar-na-conta",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 273,
-    "timeDay": 97,
-    "timeWeek": 178,
-    "timeMonth": 258,
-    "timeYear": 273,
-    "dailyMinutesDown": {}
+    "uptime": "99.11%",
+    "uptimeDay": "53.71%",
+    "uptimeWeek": "93.39%",
+    "uptimeMonth": "98.48%",
+    "uptimeYear": "99.11%",
+    "time": 270,
+    "timeDay": 90,
+    "timeWeek": 172,
+    "timeMonth": 253,
+    "timeYear": 270,
+    "dailyMinutesDown": {
+      "2026-12-03": 667
+    }
   }
 ]
